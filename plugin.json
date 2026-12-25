@@ -1,0 +1,47 @@
+{
+  "name": "Geminiz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Gmnz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "GEMINIZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Rate 1"
+    },
+    {
+      "parameter": 6,
+      "label": "Depth A"
+    },
+    {
+      "parameter": 7,
+      "label": "Fdbk A"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Rate 2"
+    },
+    {
+      "parameter": 9,
+      "label": "B Input"
+    },
+    {
+      "parameter": 13,
+      "label": "Fdbk B"
+    }
+  ],
+  "file32": "VST/geminiz-arm32.so",
+  "file64": "VST/geminiz-arm64.so",
+  "description": "A double optical phaser on a desk console: two six-stage phasers, two sweep generators, series, parallel or true stereo, a pedal and a two-button foot box.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

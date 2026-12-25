@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "geminiz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["phaser", "stereo", "envelope", "tempo-sync", "circuit-bent"],
+  "clap": [
+    "audio-effect",
+    "phaser",
+    "stereo"
+  ],
+  "vst3": "Fx|Modulation"
+}
